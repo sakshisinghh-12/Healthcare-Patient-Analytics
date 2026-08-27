@@ -7,7 +7,9 @@ Analysis of 1,500+ patient records to explore demographic and clinical patterns 
 # Dataset
 
 Source: OCD Patient Dataset (Kaggle, synthetic clinical data)
+
 Size: 1,500 patients, 17 columns
+
 Fields: age, gender, ethnicity, marital status, education, diagnosis date, obsession type, compulsion type, Y-BOCS severity scores (obsessions & compulsions), comorbidities, medications
 
 # Tools
